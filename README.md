@@ -123,6 +123,7 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 | Problem Name | Difficulty |
 |---|---|
 | [292-Nim Game](./292-nim-game) | Easy |
+| [1086-Divisor Game](./1086-divisor-game) | Easy |
 
 ## Bubble Sort
 
@@ -171,6 +172,7 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 | [198-House Robber](./198-house-robber) | Medium |
 | [338-Counting Bits](./338-counting-bits) | Easy |
 | [1013-Fibonacci Number](./1013-fibonacci-number) | Easy |
+| [1086-Divisor Game](./1086-divisor-game) | Easy |
 | [1631-Number of Sub-arrays With Odd Sum](./1631-number-of-sub-arrays-with-odd-sum) | Medium |
 
 ## Enumeration
@@ -191,6 +193,7 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 | Problem Name | Difficulty |
 |---|---|
 | [292-Nim Game](./292-nim-game) | Easy |
+| [1086-Divisor Game](./1086-divisor-game) | Easy |
 
 ## Geometry
 
@@ -234,6 +237,7 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 | Problem Name | Difficulty |
 |---|---|
 | [292-Nim Game](./292-nim-game) | Easy |
+| [1086-Divisor Game](./1086-divisor-game) | Easy |
 
 ## Knuth–Morris–Pratt Algorithm
 
@@ -275,6 +279,7 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 | [728-Self Dividing Numbers](./728-self-dividing-numbers) | Easy |
 | [866-Rectangle Overlap](./866-rectangle-overlap) | Easy |
 | [1013-Fibonacci Number](./1013-fibonacci-number) | Easy |
+| [1086-Divisor Game](./1086-divisor-game) | Easy |
 | [1406-Subtract the Product and Sum of Digits of an Integer](./1406-subtract-the-product-and-sum-of-digits-of-an-integer) | Easy |
 | [1444-Number of Steps to Reduce a Number to Zero](./1444-number-of-steps-to-reduce-a-number-to-zero) | Easy |
 | [1630-Count Odd Numbers in an Interval Range](./1630-count-odd-numbers-in-an-interval-range) | Easy |
@@ -513,4 +518,4 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 
 ## Progress
 
-**Total Problems Solved: 93**
+**Total Problems Solved: 94**
