@@ -462,6 +462,7 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 | [205-Isomorphic Strings](./205-isomorphic-strings) | Easy |
 | [242-Valid Anagram](./242-valid-anagram) | Easy |
 | [344-Reverse String](./344-reverse-string) | Easy |
+| [345-Reverse Vowels of a String](./345-reverse-vowels-of-a-string) | Easy |
 | [389-Find the Difference](./389-find-the-difference) | Easy |
 | [412-Fizz Buzz](./412-fizz-buzz) | Easy |
 | [742-To Lower Case](./742-to-lower-case) | Easy |
@@ -506,6 +507,7 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 | [283-Move Zeroes](./283-move-zeroes) | Easy |
 | [287-Find the Duplicate Number](./287-find-the-duplicate-number) | Medium |
 | [344-Reverse String](./344-reverse-string) | Easy |
+| [345-Reverse Vowels of a String](./345-reverse-vowels-of-a-string) | Easy |
 | [953-Reverse Only Letters](./953-reverse-only-letters) | Easy |
 | [2271-Rearrange Array Elements by Sign](./2271-rearrange-array-elements-by-sign) | Medium |
 | [2917-Count Pairs Whose Sum is Less than Target](./2917-count-pairs-whose-sum-is-less-than-target) | Easy |
@@ -518,4 +520,4 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 
 ## Progress
 
-**Total Problems Solved: 94**
+**Total Problems Solved: 95**
