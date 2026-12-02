@@ -49,6 +49,7 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 | [792-Binary Search](./792-binary-search) | Easy |
 | [948-Sort an Array](./948-sort-an-array) | Medium |
 | [1217-Relative Sort Array](./1217-relative-sort-array) | Easy |
+| [1421-Find Numbers with Even Number of Digits](./1421-find-numbers-with-even-number-of-digits) | Easy |
 | [1631-Number of Sub-arrays With Odd Sum](./1631-number-of-sub-arrays-with-odd-sum) | Medium |
 | [1677-Matrix Diagonal Sum](./1677-matrix-diagonal-sum) | Easy |
 | [2271-Rearrange Array Elements by Sign](./2271-rearrange-array-elements-by-sign) | Medium |
@@ -281,6 +282,7 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 | [1013-Fibonacci Number](./1013-fibonacci-number) | Easy |
 | [1086-Divisor Game](./1086-divisor-game) | Easy |
 | [1406-Subtract the Product and Sum of Digits of an Integer](./1406-subtract-the-product-and-sum-of-digits-of-an-integer) | Easy |
+| [1421-Find Numbers with Even Number of Digits](./1421-find-numbers-with-even-number-of-digits) | Easy |
 | [1444-Number of Steps to Reduce a Number to Zero](./1444-number-of-steps-to-reduce-a-number-to-zero) | Easy |
 | [1630-Count Odd Numbers in an Interval Range](./1630-count-odd-numbers-in-an-interval-range) | Easy |
 | [1631-Number of Sub-arrays With Odd Sum](./1631-number-of-sub-arrays-with-odd-sum) | Medium |
@@ -520,4 +522,4 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 
 ## Progress
 
-**Total Problems Solved: 95**
+**Total Problems Solved: 96**
