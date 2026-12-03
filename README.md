@@ -281,6 +281,7 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 | [866-Rectangle Overlap](./866-rectangle-overlap) | Easy |
 | [1013-Fibonacci Number](./1013-fibonacci-number) | Easy |
 | [1086-Divisor Game](./1086-divisor-game) | Easy |
+| [1195-Distribute Candies to People](./1195-distribute-candies-to-people) | Easy |
 | [1406-Subtract the Product and Sum of Digits of an Integer](./1406-subtract-the-product-and-sum-of-digits-of-an-integer) | Easy |
 | [1421-Find Numbers with Even Number of Digits](./1421-find-numbers-with-even-number-of-digits) | Easy |
 | [1444-Number of Steps to Reduce a Number to Zero](./1444-number-of-steps-to-reduce-a-number-to-zero) | Easy |
@@ -413,6 +414,7 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 | [54-Spiral Matrix](./54-spiral-matrix) | Medium |
 | [258-Add Digits](./258-add-digits) | Easy |
 | [412-Fizz Buzz](./412-fizz-buzz) | Easy |
+| [1195-Distribute Candies to People](./1195-distribute-candies-to-people) | Easy |
 | [2271-Rearrange Array Elements by Sign](./2271-rearrange-array-elements-by-sign) | Medium |
 | [2361-Calculate Digit Sum of a String](./2361-calculate-digit-sum-of-a-string) | Easy |
 | [3625-Stone Removal Game](./3625-stone-removal-game) | Easy |
@@ -522,4 +524,4 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 
 ## Progress
 
-**Total Problems Solved: 96**
+**Total Problems Solved: 97**
