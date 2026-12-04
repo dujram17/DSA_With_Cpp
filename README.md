@@ -472,6 +472,7 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 | [742-To Lower Case](./742-to-lower-case) | Easy |
 | [953-Reverse Only Letters](./953-reverse-only-letters) | Easy |
 | [2361-Calculate Digit Sum of a String](./2361-calculate-digit-sum-of-a-string) | Easy |
+| [4264-First Matching Character From Both Ends](./4264-first-matching-character-from-both-ends) | Easy |
 
 ## String Matching
 
@@ -515,6 +516,7 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 | [953-Reverse Only Letters](./953-reverse-only-letters) | Easy |
 | [2271-Rearrange Array Elements by Sign](./2271-rearrange-array-elements-by-sign) | Medium |
 | [2917-Count Pairs Whose Sum is Less than Target](./2917-count-pairs-whose-sum-is-less-than-target) | Easy |
+| [4264-First Matching Character From Both Ends](./4264-first-matching-character-from-both-ends) | Easy |
 
 ## Z Algorithm
 
@@ -524,4 +526,4 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 
 ## Progress
 
-**Total Problems Solved: 97**
+**Total Problems Solved: 98**
