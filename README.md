@@ -50,6 +50,7 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 | [948-Sort an Array](./948-sort-an-array) | Medium |
 | [1217-Relative Sort Array](./1217-relative-sort-array) | Easy |
 | [1421-Find Numbers with Even Number of Digits](./1421-find-numbers-with-even-number-of-digits) | Easy |
+| [1556-Make Two Arrays Equal by Reversing Subarrays](./1556-make-two-arrays-equal-by-reversing-subarrays) | Easy |
 | [1631-Number of Sub-arrays With Odd Sum](./1631-number-of-sub-arrays-with-odd-sum) | Medium |
 | [1677-Matrix Diagonal Sum](./1677-matrix-diagonal-sum) | Easy |
 | [2271-Rearrange Array Elements by Sign](./2271-rearrange-array-elements-by-sign) | Medium |
@@ -225,6 +226,7 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 | [389-Find the Difference](./389-find-the-difference) | Easy |
 | [645-Set Mismatch](./645-set-mismatch) | Easy |
 | [1217-Relative Sort Array](./1217-relative-sort-array) | Easy |
+| [1556-Make Two Arrays Equal by Reversing Subarrays](./1556-make-two-arrays-equal-by-reversing-subarrays) | Easy |
 | [3227-Find Missing and Repeated Values](./3227-find-missing-and-repeated-values) | Easy |
 
 ## Heap (Priority Queue)
@@ -445,6 +447,7 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 | [748-Largest Number At Least Twice of Others](./748-largest-number-at-least-twice-of-others) | Easy |
 | [948-Sort an Array](./948-sort-an-array) | Medium |
 | [1217-Relative Sort Array](./1217-relative-sort-array) | Easy |
+| [1556-Make Two Arrays Equal by Reversing Subarrays](./1556-make-two-arrays-equal-by-reversing-subarrays) | Easy |
 | [2917-Count Pairs Whose Sum is Less than Target](./2917-count-pairs-whose-sum-is-less-than-target) | Easy |
 
 ## Stack
@@ -526,4 +529,4 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 
 ## Progress
 
-**Total Problems Solved: 98**
+**Total Problems Solved: 99**
