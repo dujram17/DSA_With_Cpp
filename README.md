@@ -292,6 +292,7 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 | [2238-A Number After a Double Reversal](./2238-a-number-after-a-double-reversal) | Easy |
 | [2383-Add Two Integers](./2383-add-two-integers) | Easy |
 | [2556-Convert the Temperature](./2556-convert-the-temperature) | Easy |
+| [2608-Count the Digits That Divide a Number](./2608-count-the-digits-that-divide-a-number) | Easy |
 | [2630-Alternating Digit Sum](./2630-alternating-digit-sum) | Easy |
 | [2752-Sum Multiples](./2752-sum-multiples) | Easy |
 | [2812-Find the Maximum Achievable Number](./2812-find-the-maximum-achievable-number) | Easy |
@@ -529,4 +530,4 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 
 ## Progress
 
-**Total Problems Solved: 99**
+**Total Problems Solved: 100**
