@@ -31,6 +31,7 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 | [152-Maximum Product Subarray](./152-maximum-product-subarray) | Medium |
 | [153-Find Minimum in Rotated Sorted Array](./153-find-minimum-in-rotated-sorted-array) | Medium |
 | [154-Find Minimum in Rotated Sorted Array II](./154-find-minimum-in-rotated-sorted-array-ii) | Hard |
+| [162-Find Peak Element](./162-find-peak-element) | Medium |
 | [164-Maximum Gap](./164-maximum-gap) | Medium |
 | [169-Majority Element](./169-majority-element) | Easy |
 | [179-Largest Number](./179-largest-number) | Medium |
@@ -75,6 +76,7 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 | [81-Search in Rotated Sorted Array II](./81-search-in-rotated-sorted-array-ii) | Medium |
 | [153-Find Minimum in Rotated Sorted Array](./153-find-minimum-in-rotated-sorted-array) | Medium |
 | [154-Find Minimum in Rotated Sorted Array II](./154-find-minimum-in-rotated-sorted-array-ii) | Hard |
+| [162-Find Peak Element](./162-find-peak-element) | Medium |
 | [268-Missing Number](./268-missing-number) | Easy |
 | [287-Find the Duplicate Number](./287-find-the-duplicate-number) | Medium |
 | [367-Valid Perfect Square](./367-valid-perfect-square) | Easy |
@@ -530,4 +532,4 @@ A collection of my Data Structures and Algorithms learning, practice, and proble
 
 ## Progress
 
-**Total Problems Solved: 100**
+**Total Problems Solved: 101**
